@@ -1,16 +1,32 @@
-## Hi there 👋
+# Матвеенко Эльвира
 
-<!--
-**elinnlle/elinnlle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS-разработчик.  
+Фокус: архитектура приложений, CoreData/SwiftData, клиент–серверное взаимодействие, интеграция AI и ML.
 
-Here are some ideas to get you started:
+Студентка 3 курса направления «Программная инженерия».
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Избранные проекты
+
+### [📊 SHMR](https://github.com/elinnlle/SHMR)
+Финансовое приложение (Летняя школа Яндекса) 
+SwiftData • CoreData • DI  
+
+### [🧠 Planeuro](https://github.com/elinnlle/Planeuro)
+Планировщик задач с GPT-интеграцией  
+UIKit • OpenAI API • Background Tasks   
+
+### [🏢 Mortify](https://github.com/elinnlle/Mortify)
+ML-ориентированный ипотечный калькулятор 
+SwiftUI • Create ML • Core ML   
+
+### [🦆 MacDuck](https://github.com/elinnlle/MacDuck)
+macOS productivity tool  
+SwiftUI • Clipboard • Global Hotkeys  
+
+### 💣 [Bomberman](https://github.com/elinnlle/Bomberman)
+Клиент-серверная мультиплеерная игра   
+Swift • Python • Websocket   
+
+
