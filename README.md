@@ -10,7 +10,7 @@ iOS-разработчик.
 ## 🚀 Избранные проекты
 
 ### [📊 SHMR](https://github.com/elinnlle/SHMR)
-Финансовое приложение (Летняя школа Яндекса) 
+Финансовое приложение (Летняя школа Яндекса)   
 SwiftData • CoreData • DI  
 
 ### [🧠 Planeuro](https://github.com/elinnlle/Planeuro)
@@ -18,7 +18,7 @@ SwiftData • CoreData • DI
 UIKit • OpenAI API • Background Tasks   
 
 ### [🏢 Mortify](https://github.com/elinnlle/Mortify)
-ML-ориентированный ипотечный калькулятор 
+ML-ориентированный ипотечный калькулятор   
 SwiftUI • Create ML • Core ML   
 
 ### [🦆 MacDuck](https://github.com/elinnlle/MacDuck)
